@@ -23,7 +23,7 @@ Featured apps below; 90+ Android apps published in total.
 - **Delivery & Logistics:** [Hero Deliver Express](https://play.google.com/store/apps/details?id=herodeliver.zarin.solutions)
 
 ## 🌐 Websites Delivered
-- **Recent work:** Hussain Leather Sports (hussainleathersports.com)
+- **Recent work:** [Hussain Leather Sports](https://hussainleathersports.com)
 - **E-commerce (Fashion & Clothing):** Polka Dots, Original.pk, Heer Rang, Yes Online, Hang Ten Pakistan, Zaaviay, Jade Online
 - **Beauty & Cosmetics:** Skinbase, Charisma, Care Cosmetics, The Beauty World, Malak, Gabrini
 - **Supplements & Wellness:** Fitzone, ESN, GNC, Dymatize, Healthorry, NB Care
