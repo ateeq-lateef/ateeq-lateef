@@ -41,4 +41,5 @@ Featured apps below; 90+ Android apps published in total.
 - **Education & Professional Services:** Tutor Tide HK, Abacus Consulting, Rubio Law Firm, Busy.pk
 - **Other:** JYXcel, RCM Crest, Ainua Essence, Le Basse Khass, Nashar News, Dastakdo, Zynveros
 
-*Websites and apps belong to their respective clients; shared here as examples of design and development experience.*
+## Ownership Disclaimer
+These projects were built and delivered for clients during my freelancing work. The applications listed above are publicly available Google Play Store projects. App ownership, branding, contents, trademarks, and intellectual property remain with their respective owners/clients. I claim no ownership over them; they are shared here only as examples of my design and development experience.
