@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Ateeq Lateef 👋
 
-<!--
-**ateeq-lateef/ateeq-lateef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Flutter Developer (Android & iOS)** with 6+ years of experience building mobile apps and websites.
+**110+ websites and Android apps successfully delivered.**
 
-Here are some ideas to get you started:
+- 🏢 Novexa Solutions — https://www.novexasolutions.uk
+- 📍 Multan, Pakistan
+- 💼 LinkedIn: https://www.linkedin.com/in/ateeq-lateef
+- 📧 contact@novexasolutions.uk
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+UI/UX Design · Web Development · Mobile App Development · Brand Identity · SEO Marketing · AI Solutions
+
+## Skills
+Flutter & Dart (BLoC / GetX / Riverpod) · Firebase (Auth, Firestore, FCM) · REST APIs · Android & iOS deployment (Play Store + App Store) · Payment gateway integration · Admin panels & dashboards · Customer & vendor apps · Generative AI / LLM integration · Python & ML · React.js / Node.js · SQL · Git
+
+## 📱 Android Apps (Google Play Store)
+- **E-commerce & Shopping:** [Tejarah World Marketplace](https://play.google.com/store/apps/details?id=zarin.tejarahworld.com.user), [Friday Charm](https://play.google.com/store/apps/details?id=com.fridaycharm), [Rehmania Herbs](https://play.google.com/store/apps/details?id=rehmaniaherbs.zarin.solutions), [Sargodha Autos](https://play.google.com/store/apps/details?id=sgdautos.zarin.solutions)
+- **Food & Restaurant:** [Ranchers Cafe](https://play.google.com/store/apps/details?id=com.ranchers.customer), [Tandoori Restaurant Pakistan](https://play.google.com/store/apps/details?id=com.blink.tandoori), [David Kebab](https://play.google.com/store/apps/details?id=davidkebab.zarin.solutions)
+- **On-demand & Home Services:** [Khidmah360](https://play.google.com/store/apps/details?id=khidmah360user.zarin.solutions) (user + [partner](https://play.google.com/store/apps/details?id=khidmah360partner.zarin.solutions) apps)
+- **Business & Productivity:** [Zarin POS – Complete Offline POS](https://play.google.com/store/apps/details?id=pos.zarin.solutions), [What's Ai Chat – AI CRM for WhatsApp](https://play.google.com/store/apps/details?id=whatsaichat.com)
+- **Delivery & Logistics:** [Hero Deliver Express](https://play.google.com/store/apps/details?id=herodeliver.zarin.solutions)
+
+## 🌐 Websites Delivered
+- **Recent work:** Hussain Leather Sports (hussainleathersports.com)
+- **E-commerce (Fashion & Clothing):** Polka Dots, Original.pk, Heer Rang, Yes Online, Hang Ten Pakistan, Zaaviay, Jade Online
+- **Beauty & Cosmetics:** Skinbase, Charisma, Care Cosmetics, The Beauty World, Malak, Gabrini
+- **Supplements & Wellness:** Fitzone, ESN, GNC, Dymatize, Healthorry, NB Care
+- **Perfumes & Fragrances:** Lattafa Pakistan, Swiss Arabian, Friday Charm, Perfume Dubai, Al Jazeera Perfumes, Fragrant Counter, Veil & Vapor
+- **General E-commerce:** P448, Power Sheds, Well & Well, Fleishigs, Paper & Tea, Patiala Diamonds, Jewelex Jewelry, Ocio, Tejarah World, Sargodha Autos, MR DIY, Bacha Store, Market Mix Mart, AD Collection Worldwide, Premium Bag, Coffee Day Shop
+- **Restaurants & Food:** Dawn BBQ Restaurant, Tandoori Restaurants, Ranchers Cafe, Emamabadi Barfi, Dar Al Mahi
+- **Corporate & Business:** Chief, Xanders, Old Mill Textiles, Suetzco, Gulf Trading UAE, Vertex Power Solution, Dativo PK, Bashir United Technologies, Skylinks SPC, Accounting Lodge
+- **Technology & Digital Services:** Zarin Solutions, United Web Studios, Haris Web Studio, Safal Tech Solution, Klicksy Digitizing, Forex Premium Bots, CBNC Corporation
+- **Healthcare:** FOY Dental Care, Peaceway Rehabilitation Center, IQRA Mental Health
+- **Hotel, Travel & Hospitality:** Hotel Faran, Mahod & Camp, Ahsan Naz Group Tickets
+- **Home & Professional Services:** Remodeling.ae, Wallmend, HAU Services, Anfa Towing, Home Guard Security, Alka Fire, Maid My Day Cleaning, 34 Organic Cleaner
+- **Welfare & Non-profit:** Saving Lives Welfare, JFHW Welfare Foundation, Revive Revival of Change
+- **Creative & Lifestyle:** Asia's Collection, Azamora by AF, Hijab by FH, Hadia Paint Studio
+- **Sports & Fitness:** NA Fitness, Velzo Sports, Callaway Golf
+- **Education & Professional Services:** Tutor Tide HK, Abacus Consulting, Rubio Law Firm, Busy.pk
+- **Other:** JYXcel, RCM Crest, Ainua Essence, Le Basse Khass, Nashar News, Dastakdo, Zynveros
+
+*Websites and apps belong to their respective clients; shared here as examples of design and development experience.*
